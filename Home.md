@@ -69,3 +69,15 @@ The steps are provided below, along with reference images at the bottom of this 
 <img width="750" alt="terminal_prefs_fonts" src="https://user-images.githubusercontent.com/10262117/196289899-a650c326-6fff-4605-b31a-dee85bff5857.jpg">
 
 <img width="750" alt="terminal_prefs_fonts" src="https://user-images.githubusercontent.com/10262117/196289916-af70a963-beea-43a1-8c04-cdb7eb078b6f.jpg">
+
+#### Creating Rosetta Terminal
+
+<img width="750" alt="finder_applications" src="https://user-images.githubusercontent.com/10262117/196302410-8819e098-2c88-4a0b-ba4c-7369d217436f.png">
+
+<img width="750" alt="finder_terminal_duplicate" src="https://user-images.githubusercontent.com/10262117/196302471-5d3a707f-265f-49e6-8dd0-a0c2c7fe8f7f.png">
+
+<img width="750" alt="finder_terminal_rename" src="https://user-images.githubusercontent.com/10262117/196302524-e5c5d129-f2e3-4657-94f8-8cc586de0b7d.png">
+
+<img width="750" alt="finder_terminal_getinfo" src="https://user-images.githubusercontent.com/10262117/196302579-f0a70508-b1d2-4fd0-8aa3-75744060d3e9.png">
+
+<img width="750" alt="finder_terminal_openusingrosetta" src="https://user-images.githubusercontent.com/10262117/196302625-e09ae4ed-c736-48fa-8df0-8b6dbd8755ac.png">

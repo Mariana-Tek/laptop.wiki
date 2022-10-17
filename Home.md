@@ -30,7 +30,24 @@ See reference images for the visual steps for both Terminal/iTerm at the bottom 
 
 ### Installing NPM via NVM
 
-Installing the commonly-used version of Node.js + NPM for our projects requires a bit of a workaround that may be non-obvious
+Installing the commonly-used version of Node.js + NPM for our projects requires a bit of a workaround that may be non-obvious to those unfamiliar with M1 + Node compilation nuances.
+
+To avoid compilation errors for Node.js at the version used in our Mariana Django project, 14.19.1 - you need to leverage the Rosetta translation layer.
+
+The steps are provided below, along with reference images at the bottom of this document.
+
+1. Open the 'Finder' application
+2. Navigate to 'Applications'
+3. Open the 'Utilities' directory
+4. Find the 'Terminal' application, right-click on the application and select 'Duplicate'
+5. Rename the newly copied 'Terminal' application to 'Rosetta Terminal'
+6. After committing the change in name, right-click the 'Rosetta Terminal' application and select 'Get Info'
+7. In the information modal, check 'Open using Rosetta'
+8. Close out any existing 'Terminal' or 'Rosetta Terminal' applications
+9. Open 'Rosetta Terminal' and type the word 'arch' confirming you see 'i386' instead of 'arm64'
+10. If you do not see 'i386' returned, repeat the steps above confirming all steps taken were correct
+11. If you so see 'i386', proceed with installation of `nvm` per the instructions current to their project, ensuring that all steps performed are done so within the 'Rosetta Terminal': [NVM - Installing and Updating](https://github.com/nvm-sh/nvm#installing-and-updating)
+12. After successfully installing `nvm`, close out of the 'Rosetta Terminal' - you do not need to use this again, for the foreseeable future in day-to-day activities.
 
 
 ---

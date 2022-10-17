@@ -33,6 +33,7 @@ See reference images for the visual steps for both Terminal/iTerm at the bottom 
 Installing the commonly-used version of Node.js + NPM for our projects requires a bit of a workaround that may be non-obvious
 
 
+---
 
 ### Reference Images
 

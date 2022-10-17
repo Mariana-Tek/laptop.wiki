@@ -1,5 +1,3 @@
-## Intro
-
 A short collection of tips/tricks related to the usage of the `laptop` repository and its `mac` script.
 
 ### Setting Meslo Font in Terminal/iTerm
